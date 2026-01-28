@@ -72,3 +72,4 @@ The goal of Stickies AI is to transform passive productivity tools into an activ
 
 ## Stakeholder Interviews Reference
 [[Interview with Trip Master (Jan 21, 2026) – Transcript]]
+[[Interview with Chris Gregg (Jan 21, 2026) – Transcript]]
