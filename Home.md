@@ -69,8 +69,3 @@ Stickies AI unifies productivity, learning, and information awareness in a singl
 ## Project Goal
 
 The goal of Stickies AI is to transform passive productivity tools into an active, engaging system that helps users remember better, act faster, and build lasting habits—using simple, intelligent sticky notes as the core interaction model.
-
-## Stakeholder Interviews Reference
-- [[Interview with Trip Master (Jan 21, 2026) – Transcript]]
-- [[Interview with Chris Gregg (Jan 21, 2026) – Transcript]]
-- [[Interview with Pratyush during SGM (Jan 22, 2026) – Note]]
