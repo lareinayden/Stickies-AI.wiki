@@ -1,6 +1,4 @@
-# Stickies AI – Project Overview
-
-## 1-Line Description
+# Stickies AI – Project Overview <img width="30" alt="Stickies Logo" src="https://github.com/user-attachments/assets/72723cb1-c036-41f4-be09-b49e43413150" />
 
 **Stickies AI** is an AI-powered dashboard that transforms voice-captured tasks, technical concepts, and curated news feeds into interactive, habit-forming digital “Sticky Notes” with automated recall and summarization.
 
@@ -69,3 +67,9 @@ Stickies AI unifies productivity, learning, and information awareness in a singl
 ## Project Goal
 
 The goal of Stickies AI is to transform passive productivity tools into an active, engaging system that helps users remember better, act faster, and build lasting habits—using simple, intelligent sticky notes as the core interaction model.
+
+---
+
+## Related Documents
+
+- [PRD: Stickies AI](https://github.com/lareinayden/Stickies-AI/wiki/PRD:-Stickies-AI)
