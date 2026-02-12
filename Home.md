@@ -73,3 +73,4 @@ The goal of Stickies AI is to transform passive productivity tools into an activ
 ## Related Documents
 
 - [PRD: Stickies AI](https://github.com/lareinayden/Stickies-AI/wiki/PRD:-Stickies-AI)
+- [Interview Questions: Stickies AI](https://github.com/lareinayden/Stickies-AI/wiki/Interview-Questions-%E2%80%90-Stickies-AI)
